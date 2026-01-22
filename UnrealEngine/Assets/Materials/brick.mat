@@ -1,0 +1,16 @@
+{
+	"shader": {
+		"vertex":   "Assets/shaders/VertexShader.glsl",
+		"fragment": "Assets/shaders/FragmentShader.glsl"
+	},
+	"params":
+		{
+			"textures":
+			[
+				{
+					"name": "brickTexture",
+					"path": "Assets/models/cyborg/cyborg_diffuse.png"
+				}
+			]
+		}
+}
